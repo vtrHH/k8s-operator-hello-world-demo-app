@@ -1,0 +1,14 @@
+apiVersion: apps.demo.local/v1alpha1
+kind: DemoApp
+metadata:
+  labels:
+    app.kubernetes.io/name: operator
+    app.kubernetes.io/managed-by: kustomize
+  name: demoapp-sample
+spec:
+  # The container image to deploy
+  image: "vtrhh/hello-world-app"
+  # Number of replicas
+  replicas: 1
+  # Port the container listens on
+  port: 3000
